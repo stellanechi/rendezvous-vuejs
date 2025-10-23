@@ -1,30 +1,3 @@
-<template>
-  <div>
-    <div class="flex flex-row justify-between items-center px-16 pt-10 pb-2">
-      <div>
-        <h2 class="text-2xl font-bold text-gray-900">Trending events</h2>
-      </div>
-      <div class="flex items-center cursor-pointer">
-        <p class="text-gray-600 text-sm mr-2">View all trending events</p>
-        <img src="../assets/images/Arrow--up-right.png" alt="top arrow" />
-      </div>
-    </div>
-
-    <!-- Card section -->
-    <div class="flex flex-wrap gap-6">
-      <EventCard
-        v-for="(event, index) in events"
-        :key="index"
-        :title="event.title"
-        :date="event.date"
-        :description="event.description"
-        :image="event.image"
-        :link="event.link"
-      />
-    </div>
-  </div>
-</template>
-
 <script>
 import EventCard from "./EventCard.vue";
 
@@ -62,5 +35,40 @@ export default {
       ],
     };
   },
+  methods: {
+    handleViewEvent(event) {
+      this.$emit("event-selected", event);
+    },
+  },
 };
 </script>
+
+<template>
+  <div>
+    <div class="flex flex-row justify-between items-center px-16 pt-8 pb-2">
+      <div>
+        <h2 class="text-2xl font-bold text-gray-900">Trending events</h2>
+      </div>
+      <div class="flex items-center cursor-pointer">
+        <p class="text-gray-600 text-sm mr-2">View all trending events</p>
+        <img src="../assets/images/Arrow--up-right.png" alt="top arrow" />
+      </div>
+    </div>
+
+    <!-- Card section -->
+    <div class="px-20 pb-16">
+      <div class="flex flex-wrap gap-20">
+        <EventCard
+          v-for="(event, index) in events"
+          :key="index"
+          :title="event.title"
+          :date="event.date"
+          :description="event.description"
+          :image="event.image"
+          :link="event.link"
+          @view-event="handleViewEvent"
+        />
+      </div>
+    </div>
+  </div>
+</template>

@@ -21,9 +21,10 @@ export default {
         </div>
 
         <!-- Right Content - Search Box -->
-        <div class="lg:ml-auto w-full max-w-md">
+        <!-- <div class="lg:ml-auto w-full max-w-md"></div> -->
+        <div class="w-full max-w-md">
           <div
-            class="bg-white bg-opacity-95 backdrop-blur-xl rounded-2xl p-6 shadow-2xl border border-white border-opacity-40"
+            class="flex flex-row bg-white bg-opacity-95 backdrop-blur-xl rounded-2xl p-6 shadow-2xl border border-white border-opacity-40"
           >
             <!-- Search Input -->
             <div class="relative mb-4">

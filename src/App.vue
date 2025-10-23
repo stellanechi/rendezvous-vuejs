@@ -24,11 +24,11 @@ export default {
 <template>
   <div>
     <Banner />
-    <div>
-      Selected Evenet:
+    <div class="p-10 font-semibold text-lg">
+      Selected Event:
       {{ selectedEvent ? selectedEvent.title : "No event selected" }}
     </div>
-    <TrendingEvents />
+    <TrendingEvents @event-selected="selectedEvent = $event" />
     <Discover />
     <Footer />
   </div>
