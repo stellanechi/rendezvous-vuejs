@@ -21,41 +21,39 @@ export default {
         </div>
 
         <!-- Right Content - Search Box -->
-        <!-- <div class="lg:ml-auto w-full max-w-md"></div> -->
-        <div class="w-full max-w-md">
+        <div class="w-full max-w-4xl mx-auto">
           <div
-            class="flex flex-row bg-white bg-opacity-95 backdrop-blur-xl rounded-2xl p-6 shadow-2xl border border-white border-opacity-40"
+            class="flex items-center bg-white rounded-lg shadow-4xl px-6 py-5 space-x-4"
           >
-            <!-- Search Input -->
-            <div class="relative mb-4">
-              <div
-                class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none"
+            <!-- Search Icon + Input -->
+            <div class="flex items-center flex-grow space-x-3">
+              <svg
+                class="h-5 w-5 text-gray-400"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
               >
-                <svg
-                  class="h-5 w-5 text-gray-400"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-                  ></path>
-                </svg>
-              </div>
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                />
+              </svg>
               <input
                 type="text"
                 placeholder="Search for an event"
-                class="w-full pl-12 pr-4 py-3 bg-white bg-opacity-80 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent text-gray-800 placeholder-gray-500 transition-all duration-200"
+                class="flex-grow bg-transparent focus:outline-none text-gray-700 placeholder-gray-400"
               />
             </div>
 
+            <!-- Divider -->
+            <div class="h-6 w-px bg-gray-300"></div>
+
             <!-- Categories Dropdown -->
-            <div class="relative mb-6">
+            <div class="relative">
               <select
-                class="w-full px-4 py-3 bg-white bg-opacity-80 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent text-gray-800 appearance-none cursor-pointer transition-all duration-200"
+                class="appearance-none bg-transparent pr-8 focus:outline-none text-gray-700 cursor-pointer"
               >
                 <option>Categories</option>
                 <option>Concerts</option>
@@ -65,10 +63,10 @@ export default {
                 <option>Festivals</option>
               </select>
               <div
-                class="absolute inset-y-0 right-0 flex items-center pr-4 pointer-events-none"
+                class="absolute inset-y-0 right-0 flex items-center pointer-events-none"
               >
                 <svg
-                  class="h-5 w-5 text-gray-400"
+                  class="h-4 w-4 text-gray-400"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -78,14 +76,14 @@ export default {
                     stroke-linejoin="round"
                     stroke-width="2"
                     d="M19 9l-7 7-7-7"
-                  ></path>
+                  />
                 </svg>
               </div>
             </div>
 
             <!-- Search Button -->
             <button
-              class="w-full bg-purple-600 hover:bg-purple-700 text-white py-3 rounded-xl font-semibold transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
+              class="bg-purple-600 hover:bg-purple-700 text-white font-semibold px-6 py-2 rounded-full transition-all duration-200"
             >
               Search
             </button>

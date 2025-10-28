@@ -3,7 +3,7 @@ import Banner from "./components/Banner.vue";
 import Discover from "./components/Discover.vue";
 import Footer from "./components/Footer.vue";
 import TrendingEvents from "./components/TrendingEvents.vue";
-// import TrendingEvents from "./components/TrendingEvents.vue";
+
 export default {
   name: "MyComponent",
 

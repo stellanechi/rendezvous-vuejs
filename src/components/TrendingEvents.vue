@@ -45,7 +45,7 @@ export default {
 
 <template>
   <div>
-    <div class="flex flex-row justify-between items-center px-16 pt-8 pb-2">
+    <div class="flex flex-row justify-between items-center px-16 pt-4">
       <div>
         <h2 class="text-2xl font-bold text-gray-900">Trending events</h2>
       </div>
@@ -57,7 +57,8 @@ export default {
 
     <!-- Card section -->
     <div class="px-20 pb-16">
-      <div class="flex flex-wrap gap-20">
+      <!-- <div class="flex flex-wrap gap-10"> -->
+      <div class="flex gap-10">
         <EventCard
           v-for="(event, index) in events"
           :key="index"
